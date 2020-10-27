@@ -67,6 +67,27 @@ _**9. List out the technical challenges with Selenium?**_
 > * It does not support the Bitmap comparison 
 > * For are reporting related capabilities have to depend on third party tools
 > * No vendor support for tool compared to commercial tools like HP UFT
-> * As there is no object repository concept in Selenium, maintainability of object becomes difficult 
+> * As there is no object repository concept in Selenium, maintainability of object becomes difficult.
 
+***
 
+_**10. What is the difference between type keys and type commands?**_
+> `TypeKeys()` will trigger Javascript event in most of cases whereas `type()` wont't. `TypeKeys()` populates the value attribute using Javascript whereas `typekeys()` emulates like actual user typing.
+
+***
+
+_**11. What is the difference between `verify` and `assert` commands?**_
+* > Verify: Verify command will check whether the element is on the page, of it is not then the test will carry on executing. In verification, all the commands are going to run guaranteed even if any of test fails.
+* > Assert: Assert allows to check whether and element is on the page or not. The test will stop on the step failed, if the asserted element is not available. In other words, the test will terminated at the point where check fails.
+
+***
+
+_**12. What is JUnit Annotations and what are different types of annotations which are useful?**_
+* In Java a special form of syntactic meta-data can be added to Java source code, this is know as annotations, variables, parameters, packages, method and classes are annotated some of the JUnit annotations which can be useful are:
+> * `Test`
+> * `Before`
+> * `After`
+> * `Ignore`
+> * `BeforeClass`
+> * `AfterClass`
+> * `RunWith`
