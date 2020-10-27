@@ -1,5 +1,5 @@
 **_1. What is Selenium and what is composed of?_**
-> Selenium is a suite of tools for automated web testing. It is composed of
+> Selenium is a suite of tools for automated web testing. It is composed of:
 > * Selenium IDE(Integrated Development Environment): it is a tool for recording and playing back. It is a firefox plugin.
 > * WebDriver and RC: It provide the APIs for a variety of languages like Java, .NET, PHP, etc. Whit most of the browsers Webdriver and RC works.
 > * Grid: Whit the help of Grid you can distribute test on multiple machines so that can be run parallel which helps in cutting down the time required for running in browser test suite.
@@ -51,19 +51,22 @@ _**7.Mention what is the use of X-path?**_
 
 ***
 
-_**8. Explain the difference between single and double in X-path?_**
-* Single Slash '/' 
+_**8. Explain the difference between single and double in X-path?**_
+* Single Slash ('/') 
 > * Single slash (/) start selection from the document node
 > * It allows you to create 'absolute' path expressions 
 * Double Slash('//')
 > * Double slash (//) start selection matching anywhere in the document
 > * It enables to create 'relative' path expressions
 
-_**9. List out the technical challenges with Selenium? Technical challenges with Selenium are**_
-* Selenium supports only web based applications
-* It does not support the Bitmap comparison 
-* For are reporting related capabilities have to depend on third party tools
-* No vendor support for tool compared to commercial tools like HP UFT
-* As there is no object repository concept in Selenium, maintainability of object becomes difficult 
- 
+***
+
+_**9. List out the technical challenges with Selenium?**_ 
+* Technical challenges with Selenium are
+> * Selenium supports only web based applications
+> * It does not support the Bitmap comparison 
+> * For are reporting related capabilities have to depend on third party tools
+> * No vendor support for tool compared to commercial tools like HP UFT
+> * As there is no object repository concept in Selenium, maintainability of object becomes difficult 
+
 
