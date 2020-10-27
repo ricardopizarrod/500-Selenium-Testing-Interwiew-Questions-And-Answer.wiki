@@ -8,3 +8,6 @@ _**2. What is Selenium 2.0?**_
 > Web Testing Tools Selenium RC and WebDriver are consolidated in single tool in Selenium 2.0
 
 _**3. Mention what is Selenium 3.0?**_
+> Selenium 3.0 is the latest version of Selenium. It has released 2 beta versions of selenium 3.0 with few of the below changes.
+> 
+
